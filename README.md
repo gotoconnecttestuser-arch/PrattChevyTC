@@ -4,17 +4,11 @@ Effective Date: November 25, 2026
 
 By opting in to receive SMS messages from Pratt, you agree to receive customer care messages.
 
-Message frequency may vary. On average, 1-2 messages per month.
-Message and data rates may apply.
-For privacy information, please review: https://github.com/gotoconnecttestuser-arch/PrattChevyPP
-
-Message Frequency
-
-Message frequency varies based on your interactions with Pratt Chevrolet.
-
-Message and Data Rates
-
-Message and data rates may apply. Contact your mobile carrier for information about your messaging plan.
+Message frequency: Message frequency may vary. On average, 1-2 messages per month.
+Opt-out: You can opt out at any time by replying STOP to any message.
+Help: Reply HELP for assistance.
+Privacy Policy: https://github.com/gotoconnecttestuser-arch/PrattChevyPP
+Carrier rates: Message and data rates may apply.
 
 Opting Out
 
