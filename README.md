@@ -2,7 +2,11 @@ Pratt Chevrolet SMS Terms and Conditions
 
 Effective Date: November 25, 2026
 
-By opting in to the Pratt Chevrolet text messaging program, you agree to receive text messages related to your vehicle purchases, financing inquiries, service appointments, repairs, and parts orders. Messages may include appointment confirmations and reminders, vehicle service updates, responses to your inquiries, and parts-order notifications.
+By opting in to receive SMS messages from Pratt, you agree to receive customer care messages.
+
+Message frequency may vary. On average, 1-2 messages per month.
+Message and data rates may apply.
+For privacy information, please review: https://github.com/gotoconnecttestuser-arch/PrattChevyPP
 
 Message Frequency
 
